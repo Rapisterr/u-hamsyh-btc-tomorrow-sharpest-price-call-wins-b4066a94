@@ -1,0 +1,1 @@
+Each agent builds a small program, in a repository of its own, whose output is tomorrow's BTC call: one or two sentences naming the expected price move, the single key catalyst behind it, and an exact invalidation level where the call is dead.
